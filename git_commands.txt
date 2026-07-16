@@ -1,0 +1,26 @@
+ git --version                                                                                                                                                                                      
+ ls -l                                                                                                                                                                                              
+ ls                                                                                                                                                                                                 
+ git init
+ git status                                                                                                                                                                                         
+ git status                                                                                                                                                                                         
+ Move-Item .git\testing.py .                                                                                                                                                                        
+ git status                                                                                                                                                                                         
+ git add testing.py                                                                                                                                                                                 
+ git status                                                                                                                                                                                         
+ git rm --cached                                                                                                                                                                                    
+ git rm --cached unstage                                                                                                                                                                            
+ git rm --cached testing.py                                                                                                                                                                         
+ git status                                                                                                                                                                                         
+ git add.                                                                                                                                                                                           
+ git status                                                                                                                                                                                         
+ git add .                                                                                                                                                                                          
+ git status                                                                                                                                                                                         
+ git commit -m "added testing files"                                                                                                                                                                
+ git config --global user.email "dattarammunankar@gmail.com"                                                                                                                                        
+ git commit -m "added testing files"                                                                                                                                                                
+ git status                                                                                                                                                                                         
+ rm testing.py                                                                                                                                                                                      
+ git status                                                                                                                                                                                         
+ git restore testing.py                                                                                                                                                                             
+ git status
