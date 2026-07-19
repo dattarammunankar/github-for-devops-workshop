@@ -1,7 +1,6 @@
 def my_fuction():
     a = 5
-    b = 6
+    return a
 
-    return d
 
 my_fuction()
